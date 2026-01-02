@@ -1,0 +1,8 @@
+{
+  "name": "KisanRaksha AI",
+  "description": "An AI-powered agricultural assistant for Indian farmers to identify crop diseases and pests, offering remedies in regional languages.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
